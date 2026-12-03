@@ -99,7 +99,7 @@
 <span class="material-symbols-outlined text-[16px]">shield</span> PRIVACY FIRST
             </span>
 <h1 class="font-headline-lg text-headline-lg md:text-5xl mb-3 tracking-tighter">Privacy Policy</h1>
-<p class="font-body-md text-text-muted">FileOrganizerAI · Last updated 2026-07-18</p>
+<p class="font-body-md text-text-muted">FileOrganizerAI · Last updated 2026-12-03</p>
 </div>
 
 <div class="bento-card rounded-xl p-bento-padding md:p-8 mb-8 border-l-4 border-l-secondary">
@@ -117,13 +117,13 @@
                 accounts, no analytics, no telemetry, no crash reporting, and no advertising.</p>
 
 <h2>Network access</h2>
-<p>FileOrganizerAI makes <strong>one</strong> network connection, and only if you choose to use
+<p>FileOrganizerAI makes <strong>one</strong> optional network connection, and only if you choose to use
                 it: the first time you turn on semantic AI, the app downloads the on-device AI model
-                (~2 GB — Microsoft's public Phi-3.5-mini) from Hugging Face. That download transfers
-                <strong>only the model itself</strong> — none of your files, filenames, folder paths, or usage
+                (~2 GB) from its official public model repository. That download transfers
+                <strong>only the model weights</strong> — none of your files, filenames, folder paths, or usage
                 data is ever sent. Once the model is installed it runs entirely on your device, and the
                 app is offline again. If you never enable AI, the app makes <strong>no network connections
-                at all</strong>. There is no auto-update or account.</p>
+                at all</strong>. There is no auto-update or cloud account.</p>
 
 <h2>Your files</h2>
 <p>All analysis and file operations (move, copy, undo) happen locally on your computer. Your
@@ -138,7 +138,7 @@
 
 <h2>Local activity log</h2>
 <p>For troubleshooting, the app writes <strong>encrypted</strong> logs <strong>on your own device</strong>
-                (next to the app, or <code>%LocalAppData%\FileOrganizer\logs\</code>). They are not plain
+                in the application's local data directory. They are not plain
                 text — you can't read or hand-edit them outside the app:</p>
 <ul>
 <li>An activity log of app actions and counts (e.g. "Analyzed 157 files into 8 groups"),
