@@ -4,3 +4,11 @@ local/
 .env
 .DS_Store
 Thumbs.db
+
+# Local-only AI agent reference & planning files (never commit to Git)
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.agents/
+.agent/
+.claude/
